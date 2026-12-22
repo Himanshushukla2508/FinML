@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+frontend/dist/
+data/raw/prices/*.csv
+data/raw/fundamentals/*.xls*
+data/processed/*
+results/*
+!**/.gitkeep
+data/DEMO_DATA.txt

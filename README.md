@@ -119,7 +119,6 @@ FinML/
 | [10 Testing](docs/10_testing.md) | Running the tests and what they check |
 | [11 Troubleshooting](docs/11_troubleshooting.md) | Error messages and their fixes |
 | [12 Limitations and roadmap](docs/12_limitations_and_roadmap.md) | Known limitations and the Phase-2 plan |
-| [How_To_Start.pdf](docs/How_To_Start.pdf), [Project_Explained.pdf](docs/Project_Explained.pdf) | The earlier PDF guides |
 
 ## Tech stack
 
